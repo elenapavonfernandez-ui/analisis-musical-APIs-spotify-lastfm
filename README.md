@@ -1,77 +1,93 @@
-# 🎵 Proyecto: Análisis de Popularidad de Canciones en la Era Digital
+# 🎵 Song Popularity in the Digital Era: Spotify & Last.fm APIs
 
-## 📁 Repositorio  
-**analisis-musical-APIs-spotify-lastfm**
-
----
-
-## 🎯 Descripción del Proyecto  
-
-**MusicStream**, una plataforma de streaming musical, busca comprender mejor las tendencias musicales y optimizar la experiencia de sus usuarios.  
-Este proyecto tiene como objetivo **analizar la popularidad de canciones lanzadas entre los años 2000 y 2005**, utilizando información obtenida de la **API de Spotify** y **Last.fm**.  
-
-El análisis se basa en criterios como:  
-- Calificaciones de los usuarios  
-- Número de reproducciones  
-- Valoraciones  
-- Año de lanzamiento  
-- Género musical y país de origen del artista  
+> **Team project** · Adalab Data Analytics Bootcamp, Module 2
 
 ---
 
-## 💡 Objetivo  
+## 🎯 Project overview
 
-Identificar las **canciones y artistas más populares entre 2000 y 2005** mediante la extracción, organización y análisis de datos.  
-La información se almacenará en una base de datos SQL para realizar consultas y obtener conclusiones relevantes sobre las tendencias musicales del periodo.
+**MusicStream**, a (fictional) music streaming platform, wants to better understand music trends and improve its users' experience.
 
----
+This project analyzes the **popularity of songs released between 2000 and 2005**, using data extracted from the **Spotify API** and the **Last.fm API**.
 
-## 🧩 Fases del Proyecto  
-
-### 🔹 Fase 1: Extracción de Datos  
-Obtención de información sobre canciones y artistas desde la **API de Spotify** y **Last.fm**.
-
-![alt text](apilastfm.png)
-
-![alt text](Apispoti.png)
-
-### 🔹 Fase 2: Organización y Almacenamiento  
-Estructuración y almacenamiento de los datos en una base de datos relacional, utilizando **SQL** para su gestión.
-
-Estructura de la Base de Datos 
-
-![alt text](Diagrama_ERD-BBDD.png)
-
-### 🔹 Fase 3: Análisis y Consultas  
-Realización de consultas y análisis para responder a preguntas como:  
-
-- 🎤 ¿Cuál es el artista con más canciones entre 2000 y 2005?  
-- 🎧 ¿Qué género musical tiene la mejor valoración?  
-- 📅 ¿En qué año se lanzaron más canciones?  
-- ⭐ ¿Cuál es la canción mejor valorada?  
-- 🏆 ¿Qué artista tiene la valoración promedio más alta?  
-- 🌍 ¿Qué país cuenta con más artistas?  
-- ⏳ ¿Qué artista ha estado activo más tiempo y cuántas canciones tiene?  
-
-![alt text](sql.png)
+The analysis is based on:
+- User ratings
+- Number of plays
+- Scores
+- Release year
+- Genre and the artist's country of origin
 
 ---
 
-## 🧠 Tecnologías y Herramientas  
+## 💡 Goal
 
-| Categoría | Herramientas |
-|------------|--------------|
-| Lenguaje de programación | Python |
-| Bases de datos | SQL |
-| APIs utilizadas | Spotify, Last.fm |
-| Control de versiones | GitHub |
-| Metodología de trabajo | Scrum (Agile) |
+Identify the **most popular songs and artists of 2000–2005** by extracting, structuring and analyzing the data.
+All data is loaded into a relational SQL database, which is then queried to draw conclusions about the trends of the period.
 
 ---
 
-## 👩‍💻 Equipo  
+## 🧩 Project phases
 
-Proyecto desarrollado por estudiantes del **Bootcamp de Análisis de Datos de Adalab**, como parte del **Módulo 2**.  
-El objetivo es consolidar los conocimientos adquiridos en **Python**, **SQL** y el **trabajo colaborativo** mediante el uso de **Git y GitHub**.  
+### 🔹 Phase 1: Data extraction
+Song and artist data pulled from the **Spotify** and **Last.fm** APIs with Python.
+
+![Last.fm API extraction](apilastfm.png)
+
+![Spotify API extraction](Apispoti.png)
+
+### 🔹 Phase 2: Data modeling and storage
+Data structured and loaded into a **MySQL** relational database.
+
+Database schema (ERD):
+
+![Database ERD](Diagrama_ERD-BBDD.png)
+
+### 🔹 Phase 3: Analysis and queries
+SQL queries to answer business questions such as:
+
+- 🎤 Which artist released the most songs between 2000 and 2005?
+- 🎧 Which genre has the highest rating?
+- 📅 In which year were the most songs released?
+- ⭐ What is the highest-rated song?
+- 🏆 Which artist has the highest average rating?
+- 🌍 Which country has the most artists?
+- ⏳ Which artist has been active the longest, and how many songs do they have?
+
+![SQL queries](sql.png)
 
 ---
+
+## 📂 Repository structure
+
+```
+├── APIs/
+│   ├── Spotify_ipynb/        # Spotify API extraction notebooks
+│   ├── LastFM_ipynb/         # Last.fm API extraction notebooks
+│   ├── CSVs/                 # Extracted data
+│   └── csv_to_mysql.ipynb    # Load into MySQL
+├── MySQL/
+│   ├── Squema_MusicStream.sql  # Schema
+│   ├── MusicStream.sql         # Database
+│   ├── Queries.sql             # Analysis queries
+│   └── Diagrama_ERD-BBDD.png
+└── README.md
+```
+
+---
+
+## 🧠 Tech stack
+
+| Category | Tools |
+|---|---|
+| Programming language | Python |
+| Database | SQL (MySQL) |
+| APIs | Spotify, Last.fm |
+| Version control | Git · GitHub |
+| Methodology | Scrum (Agile) |
+
+---
+
+## 👩‍💻 Team
+
+Developed by students of the **Adalab Data Analytics Bootcamp** as part of **Module 2**.
+The aim was to consolidate **Python**, **SQL** and **collaborative work** with **Git and GitHub**.
